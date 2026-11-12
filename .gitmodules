@@ -1,7 +1,8 @@
 [submodule "kernel/unikraft"]
 	path = kernel/unikraft
+	# Async host calls on top of the Postcard transport.
 	url = https://github.com/jprendes/unikraft.git
-	branch = fix/snapshot-transport-bootstrap
+	branch = feat/async-host-calls
 [submodule "kernel/app-elfloader"]
 	path = kernel/app-elfloader
 	# The fork, for five fixes: arm64 AT_HWCAP (upstream has it in another
